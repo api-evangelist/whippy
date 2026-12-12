@@ -72,7 +72,7 @@ Whippy is an AI-powered customer communication platform unifying SMS, email, voi
 
 Everything profiled for Whippy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whippy/](https://apis.io/providers/whippy/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (62)
 
 - [Whippy Campaigns API](https://apis.io/apis/whippy/whippy-campaigns-api/) — Send campaigns and inspect campaign analytics.
 - [Whippy Channels API](https://apis.io/apis/whippy/whippy-channels-api/) — List and inspect channels and channel membership.
@@ -81,6 +81,61 @@ Everything profiled for Whippy is published on APIs.io rather than in this repos
 - [Whippy Messaging API](https://apis.io/apis/whippy/whippy-messaging-api/) — Send SMS / MMS, email, and fax messages.
 - [Whippy Sequences API](https://apis.io/apis/whippy/whippy-sequences-api/) — Manage automated multi-step sequences and their contacts.
 - [Whippy Webhooks API](https://apis.io/apis/whippy/whippy-webhooks-api/) — Push first-party custom events into Whippy.
+- [Whippy Agents API](https://apis.io/apis/whippy/whippy-agents-api/) — The Agents API from Whippy, for agents.
+- [Whippy Analytics API](https://apis.io/apis/whippy/whippy-analytics-api/) — The Analytics API from Whippy, for analytics.
+- [Whippy Applications API](https://apis.io/apis/whippy/whippy-applications-api/) — The Applications API from Whippy, for applications.
+- [Whippy Apps API](https://apis.io/apis/whippy/whippy-apps-api/) — The Apps API from Whippy, for apps.
+- [Whippy Audit Logs API](https://apis.io/apis/whippy/whippy-audit-logs-api/) — The Audit Logs API from Whippy, for audit logs.
+- [Whippy Automation Templates API](https://apis.io/apis/whippy/whippy-automation-templates-api/) — The Automation Templates API from Whippy, for automation templates.
+- [Whippy Call Flow Webhooks API](https://apis.io/apis/whippy/whippy-call-flow-webhooks-api/) — The Call Flow Webhooks API from Whippy, for call flow webhooks.
+- [Whippy Call Flows API](https://apis.io/apis/whippy/whippy-call-flows-api/) — The Call Flows API from Whippy, for call flows.
+- [Whippy Calls API](https://apis.io/apis/whippy/whippy-calls-api/) — The Calls API from Whippy, for calls.
+- [Whippy Clicks API](https://apis.io/apis/whippy/whippy-clicks-api/) — The Clicks API from Whippy, for clicks.
+- [Whippy Connections API](https://apis.io/apis/whippy/whippy-connections-api/) — The Connections API from Whippy, for connections.
+- [Whippy Dashboards API](https://apis.io/apis/whippy/whippy-dashboards-api/) — The Dashboards API from Whippy, for dashboards.
+- [Whippy Domain Purchases API](https://apis.io/apis/whippy/whippy-domain-purchases-api/) — The Domain Purchases API from Whippy, for domain purchases.
+- [Whippy Domains API](https://apis.io/apis/whippy/whippy-domains-api/) — The Domains API from Whippy, for domains.
+- [Whippy Email API](https://apis.io/apis/whippy/whippy-email-api/) — The Email API from Whippy, for email.
+- [Whippy Endpoints API](https://apis.io/apis/whippy/whippy-endpoints-api/) — The Endpoints API from Whippy, for endpoints.
+- [Whippy Events API](https://apis.io/apis/whippy/whippy-events-api/) — The Events API from Whippy, for events.
+- [Whippy Fax API](https://apis.io/apis/whippy/whippy-fax-api/) — The Fax API from Whippy, for fax.
+- [Whippy Forms API](https://apis.io/apis/whippy/whippy-forms-api/) — The Forms API from Whippy, for forms.
+- [Whippy Integrations API](https://apis.io/apis/whippy/whippy-integrations-api/) — The Integrations API from Whippy, for integrations.
+- [Whippy Invites API](https://apis.io/apis/whippy/whippy-invites-api/) — The Invites API from Whippy, for invites.
+- [Whippy Knowledge Base Items API](https://apis.io/apis/whippy/whippy-knowledge-base-items-api/) — The Knowledge Base Items API from Whippy, for knowledge base items.
+- [Whippy Knowledge Bases API](https://apis.io/apis/whippy/whippy-knowledge-bases-api/) — The Knowledge Bases API from Whippy, for knowledge bases.
+- [Whippy Leads API](https://apis.io/apis/whippy/whippy-leads-api/) — The Leads API from Whippy, for leads.
+- [Whippy Links API](https://apis.io/apis/whippy/whippy-links-api/) — The Links API from Whippy, for links.
+- [Whippy Lists API](https://apis.io/apis/whippy/whippy-lists-api/) — The Lists API from Whippy, for lists.
+- [Whippy LLMs API](https://apis.io/apis/whippy/whippy-llms-api/) — The LLMs API from Whippy, for llms.
+- [Whippy Member Schedules API](https://apis.io/apis/whippy/whippy-member-schedules-api/) — The Member Schedules API from Whippy, for member schedules.
+- [Whippy Messages API](https://apis.io/apis/whippy/whippy-messages-api/) — The Messages API from Whippy, for messages.
+- [Whippy Metrics API](https://apis.io/apis/whippy/whippy-metrics-api/) — The Metrics API from Whippy, for metrics.
+- [Whippy Objects API](https://apis.io/apis/whippy/whippy-objects-api/) — The Objects API from Whippy, for objects.
+- [Whippy Organization API](https://apis.io/apis/whippy/whippy-organization-api/) — The Organization API from Whippy, for organization.
+- [Whippy Preferences API](https://apis.io/apis/whippy/whippy-preferences-api/) — The Preferences API from Whippy, for preferences.
+- [Whippy Properties API](https://apis.io/apis/whippy/whippy-properties-api/) — The Properties API from Whippy, for properties.
+- [Whippy Records API](https://apis.io/apis/whippy/whippy-records-api/) — The Records API from Whippy, for records.
+- [Whippy Responses API](https://apis.io/apis/whippy/whippy-responses-api/) — The Responses API from Whippy, for responses.
+- [Whippy Runs API](https://apis.io/apis/whippy/whippy-runs-api/) — The Runs API from Whippy, for runs.
+- [Whippy Segments API](https://apis.io/apis/whippy/whippy-segments-api/) — The Segments API from Whippy, for segments.
+- [Whippy Skills API](https://apis.io/apis/whippy/whippy-skills-api/) — The Skills API from Whippy, for skills.
+- [Whippy SMS API](https://apis.io/apis/whippy/whippy-sms-api/) — The SMS API from Whippy, for sms.
+- [Whippy Step Types API](https://apis.io/apis/whippy/whippy-step-types-api/) — The Step Types API from Whippy, for step types.
+- [Whippy Steps API](https://apis.io/apis/whippy/whippy-steps-api/) — The Steps API from Whippy, for steps.
+- [Whippy Tags API](https://apis.io/apis/whippy/whippy-tags-api/) — The Tags API from Whippy, for tags.
+- [Whippy Team Members API](https://apis.io/apis/whippy/whippy-team-members-api/) — The Team Members API from Whippy, for team members.
+- [Whippy Team Schedules API](https://apis.io/apis/whippy/whippy-team-schedules-api/) — The Team Schedules API from Whippy, for team schedules.
+- [Whippy Teams API](https://apis.io/apis/whippy/whippy-teams-api/) — The Teams API from Whippy, for teams.
+- [Whippy Templates API](https://apis.io/apis/whippy/whippy-templates-api/) — The Templates API from Whippy, for templates.
+- [Whippy Test Runs API](https://apis.io/apis/whippy/whippy-test-runs-api/) — The Test Runs API from Whippy, for test runs.
+- [Whippy Tests API](https://apis.io/apis/whippy/whippy-tests-api/) — The Tests API from Whippy, for tests.
+- [Whippy Tool Executions API](https://apis.io/apis/whippy/whippy-tool-executions-api/) — The Tool Executions API from Whippy, for tool executions.
+- [Whippy Tools API](https://apis.io/apis/whippy/whippy-tools-api/) — The Tools API from Whippy, for tools.
+- [Whippy Users API](https://apis.io/apis/whippy/whippy-users-api/) — The Users API from Whippy, for users.
+- [Whippy Variables API](https://apis.io/apis/whippy/whippy-variables-api/) — The Variables API from Whippy, for variables.
+- [Whippy Workflows API](https://apis.io/apis/whippy/whippy-workflows-api/) — The Workflows API from Whippy, for workflows.
+- [Whippy Whats App API](https://apis.io/apis/whippy/whippy-whats-app-api/) — The Whats App API from Whippy, for whats app.
 
 ### Published properties
 
@@ -98,6 +153,31 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Whippy Agentic Access](https://apis.io/agentic-access/whippy/whippy-agentic-access/)
 
+#### JSON Schema (14)
+
+The data models the API reads and writes.
+
+- [AcceptedResponse](https://apis.io/schemas/whippy/whippy-accepted-response/)
+- [ContactList](https://apis.io/schemas/whippy/whippy-contact-list/)
+- [CreateSequenceContactsRequest](https://apis.io/schemas/whippy/whippy-create-sequence-contacts-request/)
+- [CustomEventRequest](https://apis.io/schemas/whippy/whippy-custom-event-request/)
+- [CustomEventResponse](https://apis.io/schemas/whippy/whippy-custom-event-response/)
+- [ListAgentResponse](https://apis.io/schemas/whippy/whippy-list-agent-response/)
+- [SearchAgentVersionSnapshotsResponse](https://apis.io/schemas/whippy/whippy-search-agent-version-snapshots-response/)
+- [SearchAgentsResponse](https://apis.io/schemas/whippy/whippy-search-agents-response/)
+- [SearchToolsResponse](https://apis.io/schemas/whippy/whippy-search-tools-response/)
+- [Sequence](https://apis.io/schemas/whippy/whippy-sequence/)
+- [SequenceList](https://apis.io/schemas/whippy/whippy-sequence-list/)
+- [SequenceRun](https://apis.io/schemas/whippy/whippy-sequence-run/)
+- [ShowAgentResponse](https://apis.io/schemas/whippy/whippy-show-agent-response/)
+- [ShowToolResponse](https://apis.io/schemas/whippy/whippy-show-tool-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Whippy Context](https://apis.io/jsonld/whippy/whippy-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -111,12 +191,24 @@ Postman and Open Collection request collections.
 - [Whippy Public Campaigns Sequences API](https://apis.io/collections/whippy/open-whippy-sequences-api/)
 - [Whippy Public Campaigns Webhooks API](https://apis.io/collections/whippy/open-whippy-webhooks-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Whippy API Rules](https://apis.io/rules/whippy/whippy-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Whippy Authentication](https://apis.io/security/whippy/whippy-authentication/)
 - [Whippy Domain Security](https://apis.io/security/whippy/whippy-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Whippy Scopes](https://apis.io/scopes/whippy/whippy-scopes/)
 
 #### Plans and pricing (2)
 
@@ -143,23 +235,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.whippy.ai)
 - [Documentation](https://docs.whippy.ai)
+- [API reference](https://www.whippy.ai/developers)
 - [Pricing](https://www.whippy.ai/pricing)
+- [Sign up](https://www.whippy.ai/integrations/signupanywhere)
+- [Support](https://www.whippy.ai/integrations/categories/support)
+- [Changelog](https://www.whippy.ai/changelog)
 - [Blog](https://www.whippy.ai/blog)
+- [Terms of service](https://www.whippy.ai/legal/terms-of-service)
+- [Privacy policy](https://www.whippy.ai/legal/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 39.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 49.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 31.6 |
-| Developer ergonomics | 27.4 |
-| Access clarity | 42.1 |
+| Contract quality | 54.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 32.1 |
+| Access clarity | 40.4 |
 
-**Agent readiness 24.5** — agent-aware
+**Agent readiness 29.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,7 +267,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | platform (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -184,8 +282,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.4** — Telecommunications
+**Regulatory alignment 4.7** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whippy/](https://apis.io/providers/whippy/).
 
